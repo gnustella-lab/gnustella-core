@@ -1,0 +1,27 @@
+name: GnustellaCore
+version: ${project.version}
+main: org.gnustella.lab.core.GnustellaCorePlugin
+description: Core bootstrap plugin for the gnustella-lab ecosystem.
+authors: [gnustella-lab]
+website: https://github.com/gnustella-lab/gnustella-core
+api-version: '26.1.2'
+load: STARTUP
+prefix: GnustellaCore
+
+commands:
+  gnustella:
+    description: Shows gnustella-lab ecosystem information and diagnostics.
+    usage: /gnustella [about|plugins|status|reload]
+    aliases: [glab]
+    permission: gnustella.core.command
+
+permissions:
+  gnustella.core.command:
+    description: Allows use of the base /gnustella command.
+    default: true
+  gnustella.core.status:
+    description: Allows viewing gnustella-lab health diagnostics.
+    default: op
+  gnustella.core.reload:
+    description: Allows reloading GnustellaCore configuration.
+    default: op

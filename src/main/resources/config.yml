@@ -1,0 +1,8 @@
+# Stable ecosystem identity exposed by GnustellaCore.
+ecosystem:
+  id: gnustella-lab
+  display-name: Gnustella Lab
+
+# Diagnostic output for /gnustella status.
+diagnostics:
+  show-platform-details: true
