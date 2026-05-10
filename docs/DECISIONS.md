@@ -25,6 +25,22 @@ Build `GnustellaCore` as the first ecosystem plugin.
 - A future admin dashboard can aggregate health snapshots from all lab plugins.
 - A future shared permissions module can use this plugin as the ecosystem anchor.
 
+## Modrinth Summary
+
+Core registry and diagnostics for gnustella-lab Paper plugins.
+
+## User-Facing Description Draft
+
+GnustellaCore is the foundation plugin for the gnustella-lab ecosystem. It gives server administrators a small Paper plugin that exposes ecosystem identity, health diagnostics, and a shared registry for future lab plugins.
+
+Use it when you want gnustella-lab plugins to discover each other through a common service instead of each plugin inventing its own bootstrap layer. The MVP is intentionally conservative: no gameplay mechanics, no database, no telemetry, no external runtime dependencies, and no background schedulers.
+
+## English-Language Consistency Notes
+
+- Public documentation, plugin metadata, command output, configuration comments, release notes, and marketplace copy are written in English.
+- The preferred brand form is `GnustellaCore` for the plugin and `gnustella-lab` for the ecosystem.
+- Compatibility claims should stay narrow: Paper API `26.1.2` is verified by build and local server startup; Folia and Bukkit/Spigot compatibility are not claimed.
+
 ## Acceptance Criteria
 
 - `mvn clean verify` passes.

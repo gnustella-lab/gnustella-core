@@ -15,3 +15,5 @@ mvn clean verify
 - Do not add telemetry, obfuscation, or remote calls.
 - Document every command, permission, and configuration key.
 - Add focused tests for validation, registry behavior, and command-independent logic.
+- Write public-facing text in English, including command messages, metadata, docs, release notes, and marketplace copy.
+- Update `docs/MODRINTH.md` before any public marketplace release.

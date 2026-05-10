@@ -76,6 +76,14 @@ if (provider != null) {
 
 Plugins can also listen for `LabRegistryReadyEvent` during startup.
 
+## Marketplace Copy
+
+Modrinth-ready summary and description drafts are maintained in [`docs/MODRINTH.md`](docs/MODRINTH.md). Keep public listing copy aligned with the verified compatibility notes in this README.
+
+## Language Policy
+
+All public-facing project text should be written in English: documentation, plugin metadata, command messages, comments intended for maintainers, release notes, and marketplace copy. See [`docs/ENGLISH.md`](docs/ENGLISH.md) for the current consistency pass.
+
 ## Public Message
 
 GnustellaCore is the foundation plugin for gnustella-lab: a small Paper plugin that gives the ecosystem a shared identity, status command, and integration registry for future open source server tools.
